@@ -1,0 +1,16 @@
+country,segment,method,estimate,relative_sd
+Northland,Consumer,survey,1150,0.12
+Northland,Consumer,bottom_up,1080,0.09
+Northland,Consumer,proxy,1220,0.18
+Northland,Business,survey,610,0.15
+Northland,Business,bottom_up,570,0.10
+Eastmere,Consumer,survey,1530,0.11
+Eastmere,Consumer,bottom_up,1460,0.08
+Eastmere,Consumer,proxy,1600,0.20
+Eastmere,Business,bottom_up,780,0.12
+Eastmere,Business,proxy,820,0.22
+Southport,Consumer,survey,880,0.14
+Southport,Consumer,proxy,930,0.19
+Southport,Business,survey,470,0.16
+Southport,Business,bottom_up,455,0.11
+Southport,Business,proxy,500,0.21
