@@ -74,11 +74,11 @@ Sensitivity uses the `--shock` fraction (10% by default):
 - **Estimate shock:** multiply one method's estimates in every segment by `1 + shock`, then recalculate the grand total.
 - **Weight shock:** multiply one method's base weight by `1 + shock`, then recalculate the grand total with normalized weights.
 
-The reported deltas are differences from the baseline grand total. A positive weight shock can lower the total when that method's values are below the other methods' values. These are local scenarios, not uncertainty bounds.
+The reported deltas are differences from the baseline grand total. A positive weight shock can lower the total when that method's values are below the other methods' values. These results show the effect of small changes to the chosen weights; they are not uncertainty bounds.
 
 For uncertainty, each positive input estimate is modeled as an independent lognormal variable with mean equal to `estimate` and coefficient of variation equal to `relative_sd`. Zero relative SD makes an input fixed. Every draw is combined with the same normalized weights and aggregated. The report gives simulation mean, SD, and a central 90% interval (`p05` to `p95`) for each country and the grand total. Use `--samples 0` to omit the simulation.
 
-**Model limitation:** Independence and fixed weights are simplifying assumptions. Shared data sources, correlated methods, uncertain weights, or systematic bias can make these intervals too narrow. The output is an input-uncertainty scenario, not a statistical confidence interval for an unknown truth.
+**Model limitation:** Independence and fixed weights are simplifying assumptions. Shared data sources, correlated methods, uncertain weights, or systematic bias can make these intervals too narrow. The output describes uncertainty under the assumed input model; it is not a statistical confidence interval for the underlying quantity.
 
 ## Python API
 
